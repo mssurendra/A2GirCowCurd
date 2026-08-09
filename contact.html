@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | A2 Gir Cow Products</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #17202a;
+            background: #f6fff8;
+        }
+
+        /* ================= HEADER ================= */
+
+        .site-header {
+            background: #ffffff;
+            height: 115px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            width: 86%;
+            max-width: 1400px;
+            margin: auto;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo img {
+            width: 75px;
+            height: 75px;
+            object-fit: contain;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 38px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #555;
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: #168b4f;
+        }
+
+        .order-button {
+            background: #168b4f;
+            color: white !important;
+            text-decoration: none;
+            padding: 18px 34px;
+            border-radius: 35px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .order-button:hover {
+            background: #11733f;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact-section {
+            padding: 75px 8%;
+            min-height: calc(100vh - 115px);
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .contact-title h1 {
+            font-size: 48px;
+            color: #176b32;
+            margin-bottom: 15px;
+        }
+
+        .contact-title p {
+            font-size: 19px;
+            color: #555;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .contact-card h2 {
+            color: #176b32;
+            font-size: 27px;
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            margin-bottom: 24px;
+        }
+
+        .contact-item strong {
+            display: block;
+            color: #222;
+            font-size: 17px;
+            margin-bottom: 7px;
+        }
+
+        .contact-item p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .contact-item a {
+            color: #168b4f;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* ================= WHATSAPP ================= */
+
+        .whatsapp-button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 14px 25px;
+            background: #168b4f;
+            color: white !important;
+            border-radius: 30px;
+            text-decoration: none !important;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .whatsapp-button:hover {
+            background: #11733f;
+        }
+
+        /* ================= FOOTER ================= */
+
+        .contact-footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 900px) {
+
+            .site-header {
+                height: auto;
+                padding: 15px 0;
+            }
+
+            .nav-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-menu {
+                gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-menu a {
+                font-size: 16px;
+            }
+
+            .order-button {
+                padding: 12px 22px;
+                font-size: 16px;
+            }
+
+            .contact-section {
+                padding: 50px 5%;
+            }
+
+            .contact-title h1 {
+                font-size: 38px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <style>
+/* ================= QR CODE SECTION ================= */
+
+.qr-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 50px auto 40px auto;
+    padding: 40px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.qr-section h2 {
+    color: #087f3f;
+    font-size: 30px;
+    margin: 0 0 10px;
+    font-weight: 700;
+}
+
+.qr-section > p {
+    color: #555;
+    font-size: 16px;
+    margin: 0 0 30px;
+}
+
+.qr-container {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 35px !important;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.qr-card {
+    width: 320px !important;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.qr-card h3 {
+    color: #087f3f;
+    font-size: 20px;
+    margin: 0 0 18px;
+}
+
+.qr-image {
+    display: block !important;
+    width: 180px !important;
+    height: 180px !important;
+    margin: 0 auto 15px !important;
+}
+
+.qr-card p {
+    color: #555;
+    font-size: 14px;
+    margin: 0 0 18px;
+}
+
+.qr-button {
+    display: inline-block;
+    background: #159447;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none !important;
+    font-weight: 600;
+}
+
+.qr-button:hover {
+    background: #087f3f;
+}
+
+@media (max-width: 700px) {
+
+    .qr-container {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .qr-card {
+        width: 100% !important;
+        max-width: 320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+               <img src="images/logo.png" alt="A2 Gir Cow Products" class="logo">
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <!-- Replace YOUR_WHATSAPP_NUMBER -->
+            <a href="https://wa.me/917892002267"
+   class="order-button"
+   target="_blank">
+    💬 Order Now
+</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <main class="contact-section">
+
+        <div class="contact-title">
+
+            <h1>Contact Us</h1>
+
+            <p>
+                We would love to hear from you.
+                Contact us for A2 Gir Cow Curd, Milk and Ghee.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <!-- LEFT CARD -->
+
+            <div class="contact-card">
+
+                <h2>Get in Touch</h2>
+
+                <div class="contact-item">
+
+                    <strong>🐄 Brand</strong>
+
+                    <p>
+                        A2 Gir Cow Products
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>🥛 Products</strong>
+
+                    <p>
+                        A2 Gir Cow Curd<br>
+                        A2 Gir Cow Milk<br>
+                        A2 Gir Cow Ghee
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>📞 Phone</strong>
+
+                    <p>
+                        <a href="tel:+917892002267">
+                            +91 78920 02267 
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>📧 Email</strong>
+
+                    <p>
+                        <a href="mailto:orders@a2gircurd.in">
+                            orders@a2gircurd.in
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>📍 Address</strong>
+
+                    <p>
+                        #13, PVR Building,<br>
+                        Vittal Nagar, Kumaraswamy Layout 2nd Stage,<br>
+                        Bengaluru 560111,<br>
+                        Karnataka, India
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CARD -->
+
+            <div class="contact-card">
+
+                <h2>Order Our Products</h2>
+
+
+                <div class="contact-item">
+
+                    <strong>🥣 Fresh A2 Gir Cow Curd</strong>
+
+                    <p>
+                        Traditionally prepared in earthen Matka.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>🥛 Fresh A2 Gir Cow Milk</strong>
+
+                    <p>
+                        Pure A2 Gir Cow Milk collected fresh every day.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>🧈 Pure A2 Gir Cow Ghee</strong>
+
+                    <p>
+                        Traditionally prepared A2 Gir Cow Ghee.
+                    </p>
+
+                </div>
+
+
+                <!-- Replace YOUR_WHATSAPP_NUMBER -->
+
+                <a href="https://wa.me/917892002267"
+   class="whatsapp-button"
+   target="_blank"
+   rel="noopener noreferrer">
+    💬 Order on WhatsApp
+</a>
+
+            </div>
+
+        </div>
+<!-- ================= QR CODES ================= -->
+
+<section class="qr-section">
+
+    <h2>Connect With Us</h2>
+    <p>Scan the QR codes to order on WhatsApp or find our location.</p>
+
+    <div class="qr-container">
+
+        <!-- WhatsApp QR -->
+        <div class="qr-card">
+            <h3>📱 Order on WhatsApp</h3>
+
+            <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/917892002267"
+                alt="WhatsApp QR Code"
+                class="qr-image"
+            >
+
+            <p>Scan to order directly on WhatsApp</p>
+
+            <a
+                href="https://wa.me/917892002267"
+                target="_blank"
+                class="qr-button"
+            >
+                💬 WhatsApp Us
+            </a>
+        </div>
+
+
+        <!-- Location QR -->
+        <div class="qr-card">
+            <h3>📍 Find Our Location</h3>
+
+            <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.google.com/maps/search/?api=1%26query=Vittal+Nagar+Kumarswamy+Layout+Bengaluru+560111"
+                alt="Location QR Code"
+                class="qr-image"
+            >
+
+            <p>Scan to open our location in Google Maps</p>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Vittal+Nagar+Kumarswamy+Layout+Bengaluru+560111"
+                target="_blank"
+                class="qr-button"
+            >
+                📍 Open Location
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ================= FOOTER ================= -->
+
+        <div class="contact-footer">
+
+            <p>
+                <strong>Fresh • Pure • Traditional</strong>
+            </p>
+
+            <p>
+                © 2026 A2 Gir Cow Products. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

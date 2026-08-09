@@ -123,14 +123,11 @@ body{
 }
 
 
-.logo{
-    height:100px;
-    width:auto;
-}
-
-.logo{
-    height:90px;
-    width:auto;
+.logo {
+    height: 300px;
+    width: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .navbar{
@@ -703,3 +700,108 @@ html{
     color:#666;
     margin-bottom:0;
 }
+
+/* =====================================================
+   QR CODE SECTION
+   ===================================================== */
+
+section.qr-section {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto 0;
+    padding: 50px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+section.qr-section h2 {
+    margin: 0 0 10px;
+    color: #087f3f;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+section.qr-section > p {
+    margin: 0 0 35px;
+    color: #555;
+    font-size: 16px;
+}
+
+.qr-container {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: stretch !important;
+    gap: 35px !important;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.qr-card {
+    width: 320px !important;
+    max-width: 320px !important;
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.qr-card h3 {
+    margin: 0 0 18px;
+    color: #087f3f;
+    font-size: 20px;
+}
+
+.qr-image {
+    display: block !important;
+    width: 150px !important;
+    height: 150px !important;
+    margin: 0 auto 15px !important;
+    object-fit: contain;
+}
+
+.qr-card p {
+    margin: 0 0 18px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.qr-button {
+    display: inline-block;
+    background: #159447;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.qr-button:hover {
+    background: #087f3f;
+}
+
+
+/* =====================================================
+   MOBILE QR SECTION
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    section.qr-section {
+        padding: 40px 15px;
+    }
+
+    .qr-container {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .qr-card {
+        width: 100% !important;
+        max-width: 320px !important;
+    }
+}
+
