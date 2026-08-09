@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Products | A2 Gir Cow Curd</title>
+
+    <meta name="description"
+          content="Explore A2 Gir Cow Curd, A2 Gir Cow Milk and A2 Gir Cow Ghee prepared using traditional methods.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ================================
+           PRODUCTS PAGE
+        ================================= */
+/* PRODUCTS PAGE HEADER */
+
+header {
+    background: #ffffff;
+    padding: 12px 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #5b3718;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #a86428;
+}
+
+.nav-links a.active {
+    color: #a86428;
+    border-bottom: 2px solid #a86428;
+    padding-bottom: 5px;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 10px 15px;
+    }
+
+    header nav {
+        min-height: auto;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    header .logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+        .products-page {
+            background: #fffdf8;
+            min-height: 100vh;
+        }
+
+        /* Page Header */
+        .products-hero {
+            text-align: center;
+            padding: 65px 20px 45px;
+            background: linear-gradient(
+                135deg,
+                #fff8e8,
+                #fffdf8
+            );
+        }
+
+        .products-hero h1 {
+            margin: 0 0 12px;
+            font-size: 42px;
+            color: #5b3718;
+            font-weight: 700;
+        }
+
+        .products-hero p {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #5f5f5f;
+        }
+
+        .products-hero .highlight {
+            color: #8b5a2b;
+            font-weight: 700;
+        }
+
+        /* Products Section */
+        .products-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 55px 20px 70px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        /* Product Card */
+       .product-card {
+          position: relative;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    min-height: 650px;
+}
+
+        .product-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Product Image */
+        .product-image {
+            width: 100%;
+            height: 270px;
+            background: #f5efe4;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Product Content */
+       .product-content {
+    padding: 25px;
+    padding-bottom: 85px;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    box-sizing: border-box;
+}
+
+        .product-content h2 {
+            margin: 0 0 12px;
+            color: #5b3718;
+            font-size: 25px;
+        }
+
+        .product-content p {
+            margin: 0 0 18px;
+            color: #666;
+            font-size: 15.5px;
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .traditional-badge {
+            display: inline-block;
+            margin: 0 auto 18px;
+            padding: 7px 14px;
+            border-radius: 20px;
+            background: #fff3d6;
+            color: #79501f;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+      .product-price {
+    margin-top: 18px;
+    margin-bottom: 20px;
+    color: #70451f;
+    min-height: 105px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.price-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #5b3718;
+}
+
+.price-list {
+    width: 80%;
+    max-width: 220px;
+    margin: 0 auto;
+}
+
+.price-list div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 12px;
+    margin-bottom: 5px;
+    background: #fff8e8;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.price-list span {
+    color: #555;
+}
+
+.price-list strong {
+    color: #70451f;
+    font-weight: 700;
+}
+
+     .order-btn {
+    position: absolute;
+
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+
+    width: auto;
+
+    display: block;
+    box-sizing: border-box;
+
+    text-align: center;
+    text-decoration: none;
+
+    background: #6b3f1d;
+    color: #ffffff;
+
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.order-btn:hover {
+    background: #4e2c14;
+    transform: translateY(-2px);
+}
+        /* Information Section */
+        .product-info {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 0 20px 70px;
+            text-align: center;
+        }
+
+        .product-info h2 {
+            color: #5b3718;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .product-info p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .info-boxes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .info-box {
+            padding: 25px 18px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .info-box .icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .info-box h3 {
+            margin: 5px 0 8px;
+            color: #5b3718;
+            font-size: 19px;
+        }
+
+        .info-box p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Bottom CTA */
+        .products-cta {
+            background: #6b3f1d;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .products-cta h2 {
+            margin: 0 0 12px;
+            font-size: 30px;
+        }
+
+        .products-cta p {
+            margin: 0 auto 25px;
+            max-width: 650px;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #6b3f1d;
+            text-decoration: none;
+            padding: 13px 28px;
+            border-radius: 30px;
+            font-weight: 700;
+            transition: transform 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Mobile */
+        @media (max-width: 900px) {
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .info-boxes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .products-hero h1 {
+                font-size: 35px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .products-hero {
+                padding: 45px 18px 35px;
+            }
+
+            .products-hero h1 {
+                font-size: 30px;
+            }
+
+            .products-hero p {
+                font-size: 16px;
+            }
+
+            .products-section {
+                padding: 35px 15px 50px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .product-image {
+                height: 250px;
+            }
+
+            .info-boxes {
+                grid-template-columns: 1fr;
+            }
+
+            .products-cta h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================================
+         HEADER
+    ================================= -->
+    <header>
+
+        <nav>
+
+            <a href="index.html">
+                <img src="images/logo.png"
+                     alt="A2 Gir Curd"
+                     class="logo">
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="products-page">
+
+        <!-- ================================
+             PRODUCTS HERO
+        ================================= -->
+        <section class="products-hero">
+
+            <h1>Our Products</h1>
+
+            <p>
+                Experience the goodness of
+                <span class="highlight">A2 Gir Cow Products</span>,
+                prepared with care using traditional methods.
+            </p>
+
+        </section>
+
+
+        <!-- ================================
+             PRODUCTS
+        ================================= -->
+        <section class="products-section">
+
+            <div class="products-grid">
+
+
+                <!-- PRODUCT 1 -->
+                <article class="product-card">
+
+                  <img src="images/curd.png"
+     alt="A2 Gir Cow Curd">
+
+                    <div class="product-content">
+
+                        <span class="traditional-badge">
+                            Traditional Matka Preparation
+                        </span>
+
+                        <h2>A2 Gir Cow Curd</h2>
+
+                        <p>
+                            Fresh and naturally prepared curd made from
+                            A2 Gir cow milk using a traditional method.
+                            Carefully prepared and packed in an earthen
+                            matka.
+                        </p>
+
+                        <!-- Add your actual price here -->
+                        <div class="product-price">
+    <div class="price-title">Available Sizes & Prices</div>
+
+    <div class="price-list">
+        <div>
+            <span>500 g</span>
+            <strong>₹100</strong>
+        </div>
+
+        <div>
+            <span>1 kg</span>
+            <strong>₹200</strong>
+        </div>
+    </div>
+</div>
+
+                       
+
+                    </div>
+<a href="https://wa.me/917892002267?text=Hello%2C%20I%20would%20like%20to%20order%20A2%20Gir%20Cow%20Curd."
+   class="order-btn"
+   target="_blank"
+   rel="noopener noreferrer">
+    Order Now
+</a>
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+                <article class="product-card">
+
+                    <img src="images/gir-milk.png"
+     alt="A2 Gir Cow Milk">
+
+                    <div class="product-content">
+
+                        <span class="traditional-badge">
+                            Fresh A2 Milk
+                        </span>
+
+                        <h2>A2 Gir Cow Milk</h2>
+
+                        <p>
+                            Fresh A2 milk sourced from Gir cows and
+                            handled with care to preserve its natural
+                            goodness and freshness.
+                        </p>
+
+                        <!-- Add your actual price here -->
+                        <div class="product-price">
+    <div class="price-title">Available Sizes & Prices</div>
+
+    <div class="price-list">
+        <div>
+            <span>500 ml</span>
+            <strong>₹75</strong>
+        </div>
+
+        <div>
+            <span>1 litre</span>
+            <strong>₹100</strong>
+        </div>
+    </div>
+</div>
+
+                       <a href="https://wa.me/917892002267?text=Hello%2C%20I%20would%20like%20to%20order%20A2%20Gir%20Cow%20Milk."
+   class="order-btn"
+   target="_blank"
+   rel="noopener noreferrer">
+    Order Now
+</a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+                <article class="product-card">
+
+                   <img src="images/ghee.png"
+     alt="A2 Gir Cow Ghee">
+
+                    <div class="product-content">
+
+                        <span class="traditional-badge">
+                            Traditional Preparation
+                        </span>
+
+                        <h2>A2 Gir Cow Ghee</h2>
+
+                        <p>
+                            Traditionally prepared A2 Gir cow ghee,
+                            made with attention to quality, purity and
+                            authentic preparation methods.
+                        </p>
+
+                        <!-- Add your actual price here -->
+                        <div class="product-price">
+    <div class="price-title">Available Sizes & Prices</div>
+
+    <div class="price-list">
+        <div>
+            <span>250 g</span>
+            <strong>₹750</strong>
+        </div>
+
+        <div>
+            <span>500 g</span>
+            <strong>₹1,500</strong>
+        </div>
+
+        <div>
+            <span>1 kg</span>
+            <strong>₹3,000</strong>
+        </div>
+    </div>
+</div>
+
+                       <a href="https://wa.me/917892002267?text=Hello%2C%20I%20would%20like%20to%20order%20A2%20Gir%20Cow%20Ghee."
+   class="order-btn"
+   target="_blank"
+   rel="noopener noreferrer">
+    Order Now
+</a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================
+             WHY OUR PRODUCTS
+        ================================= -->
+       <section class="product-info">
+
+    <h2>Why Choose Our Products?</h2>
+
+    <p>
+        At A2 Gir Curd, we focus on traditional preparation,
+        freshness and quality to bring authentic dairy products
+        to your table.
+    </p>
+
+    <div class="info-boxes">
+
+        <!-- Box 1 -->
+        <div class="info-box">
+
+            <div class="icon">🐄</div>
+
+            <h3>A2 Gir Cow Milk</h3>
+
+            <p>
+                Our dairy products are prepared using milk
+                sourced from Gir cows.
+            </p>
+
+        </div>
+
+
+        <!-- Box 2 -->
+        <div class="info-box">
+
+            <div class="icon">🏺</div>
+
+            <h3>Traditional Preparation</h3>
+
+            <p>
+                Our curd is traditionally prepared and
+                packed in an earthen matka.
+            </p>
+
+        </div>
+
+
+        <!-- Box 3 -->
+        <div class="info-box">
+
+            <div class="icon">🌿</div>
+
+            <h3>Fresh & Carefully Prepared</h3>
+
+            <p>
+                We focus on freshness, quality and
+                careful preparation of every product.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- ================================
+             CALL TO ACTION
+        ================================= -->
+        <section class="products-cta">
+
+            <h2>Want to Order Our Products?</h2>
+
+            <p>
+                Contact us to know today's availability, quantities
+                and pricing.
+            </p>
+
+           <a href="https://wa.me/917892002267?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20your%20A2%20Gir%20Cow%20products."
+   class="cta-btn"
+   target="_blank"
+   rel="noopener noreferrer">
+    Order on WhatsApp
+</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+    <footer>
+
+        <p>
+            © 2026 A2 Gir Curd. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
