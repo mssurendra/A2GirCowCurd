@@ -805,3 +805,336 @@ section.qr-section > p {
     }
 }
 
+/* =========================================
+   ABOUT PAGE
+   ========================================= */
+
+.about-page {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background: #fffdf8;
+    font-size: 16px;
+}
+
+/* HEADER */
+
+.about-page header {
+    background: #ffffff;
+    padding: 10px 6%;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.about-page .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.about-page .logo-area img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.about-page .logo-area h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #7b3f00;
+}
+
+.about-page nav {
+    display: flex;
+    gap: 28px;
+}
+
+.about-page nav a {
+    text-decoration: none;
+    color: #5c3200;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.about-page nav a:hover,
+.about-page nav a.active {
+    color: #c56a00;
+}
+
+
+/* HERO SECTION */
+
+.about-page .about-hero {
+    min-height: 360px;
+    padding: 45px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    background: linear-gradient(
+        135deg,
+        #fff8e8,
+        #fffdf8
+    );
+}
+
+.about-page .about-hero-text {
+    flex: 1;
+}
+
+.about-page .about-hero-text h2 {
+    font-size: 40px;
+    margin-bottom: 18px;
+    color: #7b3f00;
+}
+
+.about-page .about-hero-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+.about-page .about-hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-page .about-hero-image img {
+    width: 100%;
+    max-width: 380px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* BUTTON */
+
+.about-page .btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background: #8b4a05;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.about-page .btn:hover {
+    background: #c56a00;
+}
+
+
+/* OUR STORY */
+
+.about-page .about-section {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 60px 10%;
+    background: white;
+}
+
+.about-page .about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-page .about-image img {
+    width: 100%;
+    max-width: 400px;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.about-page .about-content {
+    flex: 1;
+}
+
+.about-page .about-content h2 {
+    color: #7b3f00;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-page .about-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* WHY CHOOSE US */
+
+.about-page .why-us {
+    padding: 60px 7%;
+    background: #fff8e8;
+    text-align: center;
+}
+
+.about-page .why-us h2 {
+    color: #7b3f00;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.about-page .features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.about-page .feature-card {
+    background: white;
+    padding: 28px 20px;
+    min-height: 130px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-page .feature-card h3 {
+    color: #8b4a05;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.about-page .feature-card p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+
+/* COMMITMENT */
+
+.about-page .commitment {
+    text-align: center;
+    padding: 55px 15%;
+    background: white;
+}
+
+.about-page .commitment h2 {
+    color: #7b3f00;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about-page .commitment p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* CALL TO ACTION */
+
+.about-page .about-cta {
+    text-align: center;
+    padding: 55px 20px;
+    background: #f5e3c3;
+}
+
+.about-page .about-cta h2 {
+    color: #6d3900;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-page .about-cta p {
+    font-size: 17px;
+}
+
+
+/* FOOTER */
+
+.about-page footer {
+    text-align: center;
+    padding: 22px;
+    background: #5c3200;
+    color: white;
+}
+
+.about-page footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-page header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-page nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-page .about-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .about-page .about-hero-text h2 {
+        font-size: 32px;
+    }
+
+    .about-page .about-section {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    .about-page .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .about-page header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-page nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-page .about-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 6%;
+    }
+
+    .about-page .about-hero-text h2 {
+        font-size: 32px;
+    }
+
+    .about-page .about-section {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .about-page .features {
+        grid-template-columns: 1fr;
+    }
+
+}
